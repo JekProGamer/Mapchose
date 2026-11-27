@@ -1,3 +1,5 @@
 {
-  "map_timelimit": 20
+  "use_round_time": true,
+  "map_timelimit": 30,
+  "change_before_end_seconds": 10
 }
