@@ -53,6 +53,7 @@ public sealed class MapChosePlugin : BasePlugin
 
         if (_maps.Length < 2)
         {
+            _mapEndTimeUtc = default;
             Logger.LogError("MapChose: maplist.txt must contain at least 2 valid, unique map names. Map timer was not started.");
             return;
         }
