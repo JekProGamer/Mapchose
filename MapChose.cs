@@ -144,9 +144,8 @@ public sealed class MapChosePlugin : BasePlugin
             FormatDuration(remainingSeconds),
             FormatDuration(_changeBeforeEndSeconds));
 
-        ScheduleNotifications(remainingSeconds);
-
         var changeDelay = remainingSeconds - _changeBeforeEndSeconds;
+        ScheduleNotifications(changeDelay);
         _mapTimer = AddTimer(Math.Max(0.1f, changeDelay), ChangeToNextMap, TimerFlags.STOP_ON_MAPCHANGE);
 
         Logger.LogInformation(
